@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Production Incident Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Production Incident Simulator</h1>
+    <p>Monitoring & Resilience Dashboard</p>
+</header>
+
+<div class="dashboard">
+
+    <div id="healthStatus" class="status-badge">
+        Loading...
+    </div>
+    <div class="card request-card">
+        <h2>Total Requests</h2>
+        <p class="metric_value" id="totalRequests">0</p>
+    </div>
+
+    <div class="card slow-card">
+        <h2>Slow Requests</h2>
+        <p class="metric_value" id="slowRequests">0</p>
+    </div>
+
+    <div class="card avg-card">
+        <h2>Average Response Time</h2>
+        <p  class="metric_value" id="avgResponseTime">0 ms</p>
+    </div>
+    <div class="card max-card">
+        <h2>Max Response Time</h2>
+        <p class="metric_value" id="maxResponseTime">0 ms</p>
+    </div>
+    <div class="card full-width">
+        <h2>Active Fault</h2>
+
+        <p class="fault-title" id="faultStatus">
+            No Active Faults
+        </p>
+
+        <p  class="fault-detail" id="faultLatency"></p>
+
+        <p class="fault-detail" id="faultRemaining"></p>
+    </div>
+
+</div>
+
+<div class="card full-width">
+    <h2>Incident Timeline</h2>
+    <ul id="timelineList"></ul>
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
